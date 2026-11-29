@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-11-30T05:08:26.862114+09:00",
+    "duration_seconds": 0.334644,
+    "ended_at": "2026-11-30T05:08:26.502808+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 9626,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "50fe7f4d-a1",
+    "started_at": "2026-11-30T05:08:26.168164+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-11-30T05:08:26.061297+09:00",
+    "duration_seconds": 48.746166,
+    "ended_at": "2026-11-30T05:08:25.601156+09:00",
+    "error_message": "hourly crawl completed. 90 records saved. attempt=1",
+    "id": 9625,
+    "job_name": "hourly",
+    "rows_inserted": 90,
+    "run_id": "2b63a2d7-a1",
+    "started_at": "2026-11-30T05:07:36.854988+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-11-30T04:13:38.987003+09:00",
     "duration_seconds": 0.323817,
     "ended_at": "2026-11-30T04:13:38.508573+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "660c4ee3-a3",
     "started_at": "2026-11-29T00:24:45.005451+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-11-29T00:19:44.867899+09:00",
-    "duration_seconds": 0.261995,
-    "ended_at": "2026-11-29T00:19:44.475777+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
-    "id": 9526,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "6feec508-a2",
-    "started_at": "2026-11-29T00:19:44.213782+09:00",
-    "status": "NO_DATA"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-11-29T00:14:44.079410+09:00",
-    "duration_seconds": 0.350972,
-    "ended_at": "2026-11-29T00:14:43.638698+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=1",
-    "id": 9525,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "4c570b80-a1",
-    "started_at": "2026-11-29T00:14:43.287726+09:00",
-    "status": "NO_DATA"
   }
 ]
