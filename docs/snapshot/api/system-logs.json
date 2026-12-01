@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-01T10:07:49.913435+09:00",
+    "duration_seconds": 2.26098,
+    "ended_at": "2026-12-01T10:07:49.386269+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 9712,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "bfb2df38-a1",
+    "started_at": "2026-12-01T10:07:47.125289+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-01T10:07:47.001711+09:00",
+    "duration_seconds": 50.950672,
+    "ended_at": "2026-12-01T10:07:46.647604+09:00",
+    "error_message": "hourly crawl completed. 85 records saved. attempt=1",
+    "id": 9711,
+    "job_name": "hourly",
+    "rows_inserted": 85,
+    "run_id": "b7ca2ba9-a1",
+    "started_at": "2026-12-01T10:06:55.696933+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-01T09:03:35.903827+09:00",
     "duration_seconds": 0.288983,
     "ended_at": "2026-12-01T09:03:35.481634+09:00",
@@ -1271,32 +1297,6 @@
     "rows_inserted": 1,
     "run_id": "aae37d40-a2",
     "started_at": "2026-11-30T01:08:54.694276+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-11-30T01:03:54.558984+09:00",
-    "duration_seconds": 0.368371,
-    "ended_at": "2026-11-30T01:03:54.072434+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=1",
-    "id": 9612,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "6353b6ae-a1",
-    "started_at": "2026-11-30T01:03:53.704063+09:00",
-    "status": "NO_DATA"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-11-30T01:03:53.595987+09:00",
-    "duration_seconds": 53.728123,
-    "ended_at": "2026-11-30T01:03:53.092537+09:00",
-    "error_message": "hourly crawl completed. 94 records saved. attempt=1",
-    "id": 9611,
-    "job_name": "hourly",
-    "rows_inserted": 94,
-    "run_id": "47c4c499-a1",
-    "started_at": "2026-11-30T01:02:59.364414+09:00",
     "status": "SUCCESS"
   }
 ]
