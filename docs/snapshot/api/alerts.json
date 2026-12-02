@@ -1,6 +1,50 @@
 [
   {
     "alert_type": "FAILURE",
+    "created_at": "2026-12-02T10:17:40.776255+09:00",
+    "id": 10026,
+    "job_name": "kma_hourly",
+    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
+    "sent_at": "2026-12-02T10:17:40.776255+09:00",
+    "sent_to": "discord",
+    "severity": "CRITICAL",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "FAILURE",
+    "created_at": "2026-12-02T10:12:20.205644+09:00",
+    "id": 10025,
+    "job_name": "kma_hourly",
+    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "sent_at": "2026-12-02T10:12:20.205644+09:00",
+    "sent_to": "discord",
+    "severity": "CRITICAL",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "FAILURE",
+    "created_at": "2026-12-02T10:06:59.399012+09:00",
+    "id": 10024,
+    "job_name": "kma_hourly",
+    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
+    "sent_at": "2026-12-02T10:06:59.399012+09:00",
+    "sent_to": "discord",
+    "severity": "CRITICAL",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "SUCCESS",
+    "created_at": "2026-12-02T10:06:38.724217+09:00",
+    "id": 10023,
+    "job_name": "hourly",
+    "message": "Saved 85 records in 50.8s (attempt=1)",
+    "sent_at": "2026-12-02T10:06:38.724217+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "FAILURE",
     "created_at": "2026-12-02T09:14:57.442707+09:00",
     "id": 10022,
     "job_name": "kma_hourly",
@@ -501,50 +545,6 @@
     "job_name": "hourly",
     "message": "Saved 75 records in 50.1s (attempt=1)",
     "sent_at": "2026-12-01T20:05:41.352694+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-01T19:03:06.588282+09:00",
-    "id": 9976,
-    "job_name": "kma_hourly",
-    "message": "Saved 1 records in 1.4s (attempt=1)",
-    "sent_at": "2026-12-01T19:03:06.588282+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-01T19:03:04.697104+09:00",
-    "id": 9975,
-    "job_name": "hourly",
-    "message": "Saved 76 records in 46.3s (attempt=1)",
-    "sent_at": "2026-12-01T19:03:04.697104+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-01T18:06:10.299369+09:00",
-    "id": 9974,
-    "job_name": "kma_hourly",
-    "message": "Saved 1 records in 0.3s (attempt=1)",
-    "sent_at": "2026-12-01T18:06:10.299369+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-01T18:06:09.443450+09:00",
-    "id": 9973,
-    "job_name": "hourly",
-    "message": "Saved 77 records in 44.6s (attempt=1)",
-    "sent_at": "2026-12-01T18:06:09.443450+09:00",
     "sent_to": "discord",
     "severity": "INFO",
     "status": "SENT"
