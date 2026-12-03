@@ -1,5 +1,65 @@
 [
   {
+    "created_at": "2026-12-04T00:17:23.817653+09:00",
+    "ended_at": "2026-12-04T00:17:23.454735+09:00",
+    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
+    "id": 9909,
+    "job_name": "kma_daily",
+    "rows_inserted": 0,
+    "started_at": "2026-12-04T00:17:23.130340+09:00",
+    "status": "NO_DATA"
+  },
+  {
+    "created_at": "2026-12-04T00:12:23.052061+09:00",
+    "ended_at": "2026-12-04T00:12:22.713122+09:00",
+    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=1",
+    "id": 9908,
+    "job_name": "kma_daily",
+    "rows_inserted": 0,
+    "started_at": "2026-12-04T00:12:22.336860+09:00",
+    "status": "NO_DATA"
+  },
+  {
+    "created_at": "2026-12-04T00:12:22.260232+09:00",
+    "ended_at": "2026-12-04T00:12:21.884198+09:00",
+    "error_message": "daily crawl completed. 15 records saved. attempt=1",
+    "id": 9907,
+    "job_name": "daily",
+    "rows_inserted": 15,
+    "started_at": "2026-12-04T00:12:14.472348+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-04T00:07:33.774104+09:00",
+    "ended_at": "2026-12-04T00:07:33.286053+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 9906,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "started_at": "2026-12-04T00:07:33.003734+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-04T00:07:32.884677+09:00",
+    "ended_at": "2026-12-04T00:07:32.516361+09:00",
+    "error_message": "hourly crawl completed. 95 records saved. attempt=1",
+    "id": 9905,
+    "job_name": "hourly",
+    "rows_inserted": 95,
+    "started_at": "2026-12-04T00:06:43.713871+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-03T23:30:39.193897+09:00",
+    "ended_at": "2026-12-03T23:30:38.814479+09:00",
+    "error_message": "monthly crawl completed. 14 records saved. attempt=1",
+    "id": 9904,
+    "job_name": "monthly",
+    "rows_inserted": 14,
+    "started_at": "2026-12-03T23:30:00.034621+09:00",
+    "status": "SUCCESS"
+  },
+  {
     "created_at": "2026-12-03T23:06:58.159666+09:00",
     "ended_at": "2026-12-03T23:06:57.781646+09:00",
     "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
@@ -438,65 +498,5 @@
     "rows_inserted": 1,
     "started_at": "2026-12-03T08:12:57.662664+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-03T08:12:57.593254+09:00",
-    "ended_at": "2026-12-03T08:12:57.175289+09:00",
-    "error_message": "daily crawl completed. 15 records saved. attempt=1",
-    "id": 9859,
-    "job_name": "daily",
-    "rows_inserted": 15,
-    "started_at": "2026-12-03T08:12:46.894477+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-03T08:11:30.720847+09:00",
-    "ended_at": "2026-12-03T08:11:26.960625+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 9858,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "started_at": "2026-12-03T08:11:26.418807+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-03T08:06:26.281846+09:00",
-    "ended_at": "2026-12-03T08:06:25.878544+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 9857,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "started_at": "2026-12-03T08:06:05.616913+09:00",
-    "status": "FAILED"
-  },
-  {
-    "created_at": "2026-12-03T08:06:05.505291+09:00",
-    "ended_at": "2026-12-03T08:06:04.944105+09:00",
-    "error_message": "hourly crawl completed. 87 records saved. attempt=1",
-    "id": 9856,
-    "job_name": "hourly",
-    "rows_inserted": 87,
-    "started_at": "2026-12-03T08:05:11.857014+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-03T07:16:12.028380+09:00",
-    "ended_at": "2026-12-03T07:16:11.640561+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=3",
-    "id": 9855,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "started_at": "2026-12-03T07:16:11.136330+09:00",
-    "status": "NO_DATA"
-  },
-  {
-    "created_at": "2026-12-03T07:11:10.996209+09:00",
-    "ended_at": "2026-12-03T07:11:10.515279+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
-    "id": 9854,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "started_at": "2026-12-03T07:11:10.234916+09:00",
-    "status": "NO_DATA"
   }
 ]
