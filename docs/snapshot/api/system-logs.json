@@ -1,6 +1,58 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-05T07:15:43.265899+09:00",
+    "duration_seconds": 20.207945,
+    "ended_at": "2026-12-05T07:15:42.874939+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
+    "id": 10014,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "run_id": "e3898357-a3",
+    "started_at": "2026-12-05T07:15:22.666994+09:00",
+    "status": "FAILED"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-05T07:10:22.526746+09:00",
+    "duration_seconds": 20.22589,
+    "ended_at": "2026-12-05T07:10:21.453392+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "id": 10013,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "run_id": "08179b63-a2",
+    "started_at": "2026-12-05T07:10:01.227503+09:00",
+    "status": "FAILED"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-05T07:05:01.090628+09:00",
+    "duration_seconds": 20.1534,
+    "ended_at": "2026-12-05T07:05:00.691383+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
+    "id": 10012,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "run_id": "59638063-a1",
+    "started_at": "2026-12-05T07:04:40.537982+09:00",
+    "status": "FAILED"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-05T07:04:40.431983+09:00",
+    "duration_seconds": 55.25108,
+    "ended_at": "2026-12-05T07:04:40.051359+09:00",
+    "error_message": "hourly crawl completed. 88 records saved. attempt=1",
+    "id": 10011,
+    "job_name": "hourly",
+    "rows_inserted": 88,
+    "run_id": "4e5f4a1f-a1",
+    "started_at": "2026-12-05T07:03:44.800281+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-05T06:04:33.809418+09:00",
     "duration_seconds": 0.711718,
     "ended_at": "2026-12-05T06:04:33.429085+09:00",
@@ -1245,58 +1297,6 @@
     "rows_inserted": 93,
     "run_id": "d4e71c81-a1",
     "started_at": "2026-12-04T02:07:49.336683+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-04T01:18:29.599878+09:00",
-    "duration_seconds": 0.471556,
-    "ended_at": "2026-12-04T01:18:29.146720+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=3",
-    "id": 9914,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "run_id": "bf882ccb-a3",
-    "started_at": "2026-12-04T01:18:28.675164+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-04T01:13:28.532408+09:00",
-    "duration_seconds": 20.201992,
-    "ended_at": "2026-12-04T01:13:28.013796+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
-    "id": 9913,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "f8d534ed-a2",
-    "started_at": "2026-12-04T01:13:07.811804+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-04T01:08:07.672699+09:00",
-    "duration_seconds": 20.223547,
-    "ended_at": "2026-12-04T01:08:06.869766+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 9912,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "cfae4363-a1",
-    "started_at": "2026-12-04T01:07:46.646219+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-04T01:07:46.527806+09:00",
-    "duration_seconds": 53.86682,
-    "ended_at": "2026-12-04T01:07:46.148805+09:00",
-    "error_message": "hourly crawl completed. 94 records saved. attempt=1",
-    "id": 9911,
-    "job_name": "hourly",
-    "rows_inserted": 94,
-    "run_id": "8568d53a-a1",
-    "started_at": "2026-12-04T01:06:52.281982+09:00",
     "status": "SUCCESS"
   }
 ]
