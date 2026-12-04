@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-04T15:06:22.622267+09:00",
+    "duration_seconds": 0.337476,
+    "ended_at": "2026-12-04T15:06:22.271009+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 9955,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "d9aeb1d1-a1",
+    "started_at": "2026-12-04T15:06:21.933533+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-04T15:06:21.816079+09:00",
+    "duration_seconds": 45.295784,
+    "ended_at": "2026-12-04T15:06:21.439684+09:00",
+    "error_message": "hourly crawl completed. 80 records saved. attempt=1",
+    "id": 9954,
+    "job_name": "hourly",
+    "rows_inserted": 80,
+    "run_id": "891ba422-a1",
+    "started_at": "2026-12-04T15:05:36.143899+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-04T14:08:05.679635+09:00",
     "duration_seconds": 0.311669,
     "ended_at": "2026-12-04T14:08:05.247188+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "5797c599-a1",
     "started_at": "2026-12-03T08:05:11.857014+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-03T07:16:12.028380+09:00",
-    "duration_seconds": 0.504231,
-    "ended_at": "2026-12-03T07:16:11.640561+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=3",
-    "id": 9855,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "c0aa41b3-a3",
-    "started_at": "2026-12-03T07:16:11.136330+09:00",
-    "status": "NO_DATA"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-03T07:11:10.996209+09:00",
-    "duration_seconds": 0.280363,
-    "ended_at": "2026-12-03T07:11:10.515279+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
-    "id": 9854,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "cf3c1434-a2",
-    "started_at": "2026-12-03T07:11:10.234916+09:00",
-    "status": "NO_DATA"
   }
 ]
