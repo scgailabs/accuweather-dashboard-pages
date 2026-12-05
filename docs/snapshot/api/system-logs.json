@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-06T03:04:38.106404+09:00",
+    "duration_seconds": 0.32463,
+    "ended_at": "2026-12-06T03:04:37.692111+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 10093,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "5425106e-a1",
+    "started_at": "2026-12-06T03:04:37.367481+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-06T03:04:37.245812+09:00",
+    "duration_seconds": 49.972103,
+    "ended_at": "2026-12-06T03:04:36.818274+09:00",
+    "error_message": "hourly crawl completed. 92 records saved. attempt=1",
+    "id": 10092,
+    "job_name": "hourly",
+    "rows_inserted": 92,
+    "run_id": "d8ee9c4a-a1",
+    "started_at": "2026-12-06T03:03:46.846172+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-06T02:04:02.969021+09:00",
     "duration_seconds": 0.392773,
     "ended_at": "2026-12-06T02:04:02.352497+09:00",
@@ -1271,32 +1297,6 @@
     "rows_inserted": 1,
     "run_id": "519d6926-a2",
     "started_at": "2026-12-05T01:10:03.033448+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-05T01:05:02.895739+09:00",
-    "duration_seconds": 20.202942,
-    "ended_at": "2026-12-05T01:05:02.437155+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 9993,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "4ff8f1a1-a1",
-    "started_at": "2026-12-05T01:04:42.234214+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-05T01:04:42.118699+09:00",
-    "duration_seconds": 47.158104,
-    "ended_at": "2026-12-05T01:04:41.647526+09:00",
-    "error_message": "hourly crawl completed. 94 records saved. attempt=1",
-    "id": 9992,
-    "job_name": "hourly",
-    "rows_inserted": 94,
-    "run_id": "b0de0293-a1",
-    "started_at": "2026-12-05T01:03:54.489422+09:00",
     "status": "SUCCESS"
   }
 ]
