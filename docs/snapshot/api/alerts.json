@@ -1,5 +1,27 @@
 [
   {
+    "alert_type": "SUCCESS",
+    "created_at": "2026-12-06T22:05:47.785824+09:00",
+    "id": 10442,
+    "job_name": "kma_hourly",
+    "message": "Saved 1 records in 2.8s (attempt=1)",
+    "sent_at": "2026-12-06T22:05:47.785824+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "SUCCESS",
+    "created_at": "2026-12-06T22:05:44.492184+09:00",
+    "id": 10441,
+    "job_name": "hourly",
+    "message": "Saved 73 records in 49.0s (attempt=1)",
+    "sent_at": "2026-12-06T22:05:44.492184+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
     "alert_type": "NO_DATA",
     "created_at": "2026-12-06T21:15:42.286190+09:00",
     "id": 10440,
@@ -525,28 +547,6 @@
     "sent_at": "2026-12-06T11:07:02.939825+09:00",
     "sent_to": "discord",
     "severity": "CRITICAL",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-06T11:06:42.181293+09:00",
-    "id": 10392,
-    "job_name": "hourly",
-    "message": "Saved 84 records in 50.9s (attempt=1)",
-    "sent_at": "2026-12-06T11:06:42.181293+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-06T10:06:36.526900+09:00",
-    "id": 10391,
-    "job_name": "kma_hourly",
-    "message": "Saved 1 records in 5.8s (attempt=1)",
-    "sent_at": "2026-12-06T10:06:36.526900+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
     "status": "SENT"
   }
 ]
