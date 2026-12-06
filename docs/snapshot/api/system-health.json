@@ -4,28 +4,28 @@
     {
       "detail": "",
       "job_name": "daily",
-      "last_seen_at": "2026-12-07T04:14:32.840367+09:00",
+      "last_seen_at": "2026-12-07T08:13:16.156752+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
     {
       "detail": "",
       "job_name": "hourly",
-      "last_seen_at": "2026-12-07T07:06:21.767084+09:00",
+      "last_seen_at": "2026-12-07T08:06:30.206684+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
     {
       "detail": "",
       "job_name": "kma_daily",
-      "last_seen_at": "2026-12-07T04:19:54.648004+09:00",
+      "last_seen_at": "2026-12-07T08:18:38.936259+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
     {
       "detail": "",
       "job_name": "kma_hourly",
-      "last_seen_at": "2026-12-07T07:06:23.079144+09:00",
+      "last_seen_at": "2026-12-07T08:11:52.053723+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
@@ -39,16 +39,16 @@
   ],
   "last_collection": {
     "daily": {
-      "last": "2026-12-07T04:14:32.162974+09:00"
+      "last": "2026-12-07T08:13:15.471623+09:00"
     },
     "hourly": {
-      "last": "2026-12-07T07:06:16.693701+09:00"
+      "last": "2026-12-07T08:06:24.761086+09:00"
     },
     "kma_daily": {
-      "last": "2026-12-07T04:19:54.295912+09:00"
+      "last": "2026-12-07T08:18:38.548522+09:00"
     },
     "kma_hourly": {
-      "last": "2026-12-07T07:06:22.642752+09:00"
+      "last": "2026-12-07T08:11:51.629892+09:00"
     },
     "monthly": {
       "last": "2026-12-06T23:30:00.437909+09:00"
@@ -58,22 +58,22 @@
     "daily": {
       "job_name": "daily",
       "last_rows": 15,
-      "last_success_at": "2026-12-07T04:14:32.830031+09:00"
+      "last_success_at": "2026-12-07T08:13:16.148237+09:00"
     },
     "hourly": {
       "job_name": "hourly",
       "last_rows": 96,
-      "last_success_at": "2026-12-07T07:06:21.758119+09:00"
+      "last_success_at": "2026-12-07T08:06:30.197427+09:00"
     },
     "kma_daily": {
       "job_name": "kma_daily",
       "last_rows": 1,
-      "last_success_at": "2026-12-07T04:19:54.637393+09:00"
+      "last_success_at": "2026-12-07T08:18:38.926040+09:00"
     },
     "kma_hourly": {
       "job_name": "kma_hourly",
       "last_rows": 1,
-      "last_success_at": "2026-12-07T07:06:23.071095+09:00"
+      "last_success_at": "2026-12-07T08:11:52.043803+09:00"
     },
     "monthly": {
       "job_name": "monthly",
@@ -81,5 +81,8 @@
       "last_success_at": "2026-12-06T23:31:01.932950+09:00"
     }
   },
-  "recent_failures": {}
+  "recent_failures": {
+    "kma_daily": 1,
+    "kma_hourly": 1
+  }
 }
