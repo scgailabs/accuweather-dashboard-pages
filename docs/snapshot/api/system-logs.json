@@ -1,6 +1,58 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-06T21:15:42.280842+09:00",
+    "duration_seconds": 2.256042,
+    "ended_at": "2026-12-06T21:15:41.920265+09:00",
+    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=3",
+    "id": 10162,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "run_id": "6ed7f7af-a3",
+    "started_at": "2026-12-06T21:15:39.664223+09:00",
+    "status": "NO_DATA"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-06T21:10:39.518638+09:00",
+    "duration_seconds": 20.250175,
+    "ended_at": "2026-12-06T21:10:39.088061+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "id": 10161,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "run_id": "24d6eb12-a2",
+    "started_at": "2026-12-06T21:10:18.837886+09:00",
+    "status": "FAILED"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-06T21:05:18.701830+09:00",
+    "duration_seconds": 2.035204,
+    "ended_at": "2026-12-06T21:05:18.335728+09:00",
+    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=1",
+    "id": 10160,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "run_id": "a90af041-a1",
+    "started_at": "2026-12-06T21:05:16.300524+09:00",
+    "status": "NO_DATA"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-06T21:05:16.180080+09:00",
+    "duration_seconds": 57.13774,
+    "ended_at": "2026-12-06T21:05:15.740132+09:00",
+    "error_message": "hourly crawl completed. 74 records saved. attempt=1",
+    "id": 10159,
+    "job_name": "hourly",
+    "rows_inserted": 74,
+    "run_id": "f94f99f3-a1",
+    "started_at": "2026-12-06T21:04:18.602392+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-06T20:13:55.668196+09:00",
     "duration_seconds": 0.746241,
     "ended_at": "2026-12-06T20:13:55.215051+09:00",
@@ -1246,57 +1298,5 @@
     "run_id": "dbdb7a2e-a3",
     "started_at": "2026-12-05T19:19:13.189219+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-05T19:14:13.048148+09:00",
-    "duration_seconds": 20.206896,
-    "ended_at": "2026-12-05T19:14:12.585767+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
-    "id": 10062,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "30d5f240-a2",
-    "started_at": "2026-12-05T19:13:52.378872+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-05T19:08:52.250274+09:00",
-    "duration_seconds": 20.244143,
-    "ended_at": "2026-12-05T19:08:51.764009+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10061,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "310acad8-a1",
-    "started_at": "2026-12-05T19:08:31.519866+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-05T19:08:31.401106+09:00",
-    "duration_seconds": 50.70719,
-    "ended_at": "2026-12-05T19:08:30.935073+09:00",
-    "error_message": "hourly crawl completed. 76 records saved. attempt=1",
-    "id": 10060,
-    "job_name": "hourly",
-    "rows_inserted": 76,
-    "run_id": "b9251745-a1",
-    "started_at": "2026-12-05T19:07:40.227883+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-05T18:18:02.133956+09:00",
-    "duration_seconds": 20.2029,
-    "ended_at": "2026-12-05T18:18:01.722793+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "id": 10059,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "2340e15e-a3",
-    "started_at": "2026-12-05T18:17:41.519894+09:00",
-    "status": "FAILED"
   }
 ]

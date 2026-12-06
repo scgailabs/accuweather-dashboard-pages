@@ -1,36 +1,6 @@
 [
   {
     "cnt": 1,
-    "job_name": "kma_daily",
-    "last_error": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "last_event_at": "2026-11-29T20:25:04.689804+09:00",
-    "status": "FAILED",
-    "target_range_sample": null,
-    "time_slot": "2026-11-29T20:00:00+09:00",
-    "total_rows": 0
-  },
-  {
-    "cnt": 1,
-    "job_name": "hourly",
-    "last_error": null,
-    "last_event_at": "2026-11-29T21:08:21.540038+09:00",
-    "status": "SUCCESS",
-    "target_range_sample": null,
-    "time_slot": "2026-11-29T21:00:00+09:00",
-    "total_rows": 74
-  },
-  {
-    "cnt": 3,
-    "job_name": "kma_hourly",
-    "last_error": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "last_event_at": "2026-11-29T21:19:23.561899+09:00",
-    "status": "FAILED",
-    "target_range_sample": null,
-    "time_slot": "2026-11-29T21:00:00+09:00",
-    "total_rows": 0
-  },
-  {
-    "cnt": 1,
     "job_name": "hourly",
     "last_error": null,
     "last_event_at": "2026-11-29T22:08:16.195289+09:00",
@@ -4278,5 +4248,25 @@
     "target_range_sample": null,
     "time_slot": "2026-12-06T20:00:00+09:00",
     "total_rows": 1
+  },
+  {
+    "cnt": 1,
+    "job_name": "hourly",
+    "last_error": null,
+    "last_event_at": "2026-12-06T21:05:16.180080+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2026-12-06T21:00:00+09:00",
+    "total_rows": 74
+  },
+  {
+    "cnt": 3,
+    "job_name": "kma_hourly",
+    "last_error": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "last_event_at": "2026-12-06T21:15:42.280842+09:00",
+    "status": "NO_DATA",
+    "target_range_sample": null,
+    "time_slot": "2026-12-06T21:00:00+09:00",
+    "total_rows": 0
   }
 ]
