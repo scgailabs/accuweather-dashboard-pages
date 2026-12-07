@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-07T13:06:36.966586+09:00",
+    "duration_seconds": 0.260513,
+    "ended_at": "2026-12-07T13:06:36.584515+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 10213,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "207934ab-a1",
+    "started_at": "2026-12-07T13:06:36.324002+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-07T13:06:36.199940+09:00",
+    "duration_seconds": 48.624977,
+    "ended_at": "2026-12-07T13:06:35.826666+09:00",
+    "error_message": "hourly crawl completed. 82 records saved. attempt=1",
+    "id": 10212,
+    "job_name": "hourly",
+    "rows_inserted": 82,
+    "run_id": "5ebc832f-a1",
+    "started_at": "2026-12-07T13:05:47.201690+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-07T12:15:09.109573+09:00",
     "duration_seconds": 0.400051,
     "ended_at": "2026-12-07T12:15:08.774215+09:00",
@@ -1271,32 +1297,6 @@
     "rows_inserted": 0,
     "run_id": "a7c661c3-a2",
     "started_at": "2026-12-06T08:19:20.618757+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-06T08:16:19.914115+09:00",
-    "duration_seconds": 20.269444,
-    "ended_at": "2026-12-06T08:16:19.544071+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "id": 10113,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "1d4657cc-a3",
-    "started_at": "2026-12-06T08:15:59.274628+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-06T08:14:20.480724+09:00",
-    "duration_seconds": 20.22434,
-    "ended_at": "2026-12-06T08:14:20.093230+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10112,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "05102635-a1",
-    "started_at": "2026-12-06T08:13:59.868890+09:00",
     "status": "FAILED"
   }
 ]
