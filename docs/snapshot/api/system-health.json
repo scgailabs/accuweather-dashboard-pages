@@ -11,7 +11,7 @@
     {
       "detail": "",
       "job_name": "hourly",
-      "last_seen_at": "2026-12-08T09:06:57.127724+09:00",
+      "last_seen_at": "2026-12-08T10:08:53.110193+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
@@ -23,11 +23,11 @@
       "status": "IDLE"
     },
     {
-      "detail": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20)",
+      "detail": "",
       "job_name": "kma_hourly",
-      "last_seen_at": "2026-12-08T09:17:59.461004+09:00",
+      "last_seen_at": "2026-12-08T10:08:54.014032+09:00",
       "service_name": "accuweather-crawler",
-      "status": "ERROR"
+      "status": "IDLE"
     },
     {
       "detail": "",
@@ -42,13 +42,13 @@
       "last": "2026-12-08T08:14:36.233841+09:00"
     },
     "hourly": {
-      "last": "2026-12-08T09:06:52.881798+09:00"
+      "last": "2026-12-08T10:08:45.860738+09:00"
     },
     "kma_daily": {
       "last": "2026-12-08T08:14:52.846105+09:00"
     },
     "kma_hourly": {
-      "last": "2026-12-08T08:03:02.006999+09:00"
+      "last": "2026-12-08T10:08:53.439445+09:00"
     },
     "monthly": {
       "last": "2026-12-07T23:30:00.439219+09:00"
@@ -63,7 +63,7 @@
     "hourly": {
       "job_name": "hourly",
       "last_rows": 96,
-      "last_success_at": "2026-12-08T09:06:57.119032+09:00"
+      "last_success_at": "2026-12-08T10:08:53.100921+09:00"
     },
     "kma_daily": {
       "job_name": "kma_daily",
@@ -73,7 +73,7 @@
     "kma_hourly": {
       "job_name": "kma_hourly",
       "last_rows": 1,
-      "last_success_at": "2026-12-08T08:03:02.401066+09:00"
+      "last_success_at": "2026-12-08T10:08:54.003947+09:00"
     },
     "monthly": {
       "job_name": "monthly",
@@ -81,7 +81,5 @@
       "last_success_at": "2026-12-07T23:30:58.934054+09:00"
     }
   },
-  "recent_failures": {
-    "kma_hourly": 3
-  }
+  "recent_failures": {}
 }
