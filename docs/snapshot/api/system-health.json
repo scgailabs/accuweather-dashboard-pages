@@ -11,21 +11,21 @@
     {
       "detail": "",
       "job_name": "hourly",
-      "last_seen_at": "2026-12-09T00:06:56.110702+09:00",
+      "last_seen_at": "2026-12-09T01:06:24.018869+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
     {
-      "detail": "",
+      "detail": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20)",
       "job_name": "kma_daily",
-      "last_seen_at": "2026-12-09T00:18:08.220711+09:00",
+      "last_seen_at": "2026-12-09T00:23:28.965732+09:00",
       "service_name": "accuweather-crawler",
-      "status": "IDLE"
+      "status": "ERROR"
     },
     {
       "detail": "",
       "job_name": "kma_hourly",
-      "last_seen_at": "2026-12-09T00:06:56.927106+09:00",
+      "last_seen_at": "2026-12-09T01:11:45.881392+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
@@ -42,13 +42,13 @@
       "last": "2026-12-09T00:12:45.651212+09:00"
     },
     "hourly": {
-      "last": "2026-12-09T00:06:49.727823+09:00"
+      "last": "2026-12-09T01:06:19.953093+09:00"
     },
     "kma_daily": {
       "last": "2026-12-08T16:14:17.594875+09:00"
     },
     "kma_hourly": {
-      "last": "2026-12-09T00:06:56.518888+09:00"
+      "last": "2026-12-09T01:11:45.354970+09:00"
     },
     "monthly": {
       "last": "2026-12-08T23:30:00.434441+09:00"
@@ -63,7 +63,7 @@
     "hourly": {
       "job_name": "hourly",
       "last_rows": 96,
-      "last_success_at": "2026-12-09T00:06:56.102071+09:00"
+      "last_success_at": "2026-12-09T01:06:24.010137+09:00"
     },
     "kma_daily": {
       "job_name": "kma_daily",
@@ -73,7 +73,7 @@
     "kma_hourly": {
       "job_name": "kma_hourly",
       "last_rows": 1,
-      "last_success_at": "2026-12-09T00:06:56.919329+09:00"
+      "last_success_at": "2026-12-09T01:11:45.871512+09:00"
     },
     "monthly": {
       "job_name": "monthly",
@@ -82,6 +82,7 @@
     }
   },
   "recent_failures": {
-    "kma_daily": 1
+    "kma_daily": 1,
+    "kma_hourly": 1
   }
 }
