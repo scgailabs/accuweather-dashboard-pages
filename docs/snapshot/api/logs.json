@@ -1,5 +1,25 @@
 [
   {
+    "created_at": "2026-12-09T11:03:40.179077+09:00",
+    "ended_at": "2026-12-09T11:03:39.782560+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 10372,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "started_at": "2026-12-09T11:03:39.353808+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-09T11:03:39.237001+09:00",
+    "ended_at": "2026-12-09T11:03:38.827302+09:00",
+    "error_message": "hourly crawl completed. 84 records saved. attempt=1",
+    "id": 10371,
+    "job_name": "hourly",
+    "rows_inserted": 84,
+    "started_at": "2026-12-09T11:02:46.145907+09:00",
+    "status": "SUCCESS"
+  },
+  {
     "created_at": "2026-12-09T10:07:27.121851+09:00",
     "ended_at": "2026-12-09T10:07:26.677933+09:00",
     "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
@@ -477,26 +497,6 @@
     "job_name": "kma_hourly",
     "rows_inserted": 1,
     "started_at": "2026-12-08T22:10:34.742240+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-08T22:05:34.648294+09:00",
-    "ended_at": "2026-12-08T22:05:34.143817+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10322,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "started_at": "2026-12-08T22:05:13.948208+09:00",
-    "status": "FAILED"
-  },
-  {
-    "created_at": "2026-12-08T22:05:13.831406+09:00",
-    "ended_at": "2026-12-08T22:05:13.434909+09:00",
-    "error_message": "hourly crawl completed. 73 records saved. attempt=1",
-    "id": 10321,
-    "job_name": "hourly",
-    "rows_inserted": 73,
-    "started_at": "2026-12-08T22:04:25.380103+09:00",
     "status": "SUCCESS"
   }
 ]
