@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-10T07:05:59.938282+09:00",
+    "duration_seconds": 0.262761,
+    "ended_at": "2026-12-10T07:05:59.540354+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 10431,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "b4284ec1-a1",
+    "started_at": "2026-12-10T07:05:59.277593+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-10T07:05:59.163410+09:00",
+    "duration_seconds": 52.040257,
+    "ended_at": "2026-12-10T07:05:58.731880+09:00",
+    "error_message": "hourly crawl completed. 88 records saved. attempt=1",
+    "id": 10430,
+    "job_name": "hourly",
+    "rows_inserted": 88,
+    "run_id": "c2153e21-a1",
+    "started_at": "2026-12-10T07:05:06.691623+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-10T06:04:12.062642+09:00",
     "duration_seconds": 0.329592,
     "ended_at": "2026-12-10T06:04:11.675146+09:00",
@@ -1271,32 +1297,6 @@
     "rows_inserted": 0,
     "run_id": "0bd93f47-a3",
     "started_at": "2026-12-09T00:23:08.348758+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-09T00:18:08.212352+09:00",
-    "duration_seconds": 0.384909,
-    "ended_at": "2026-12-09T00:18:07.720065+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
-    "id": 10331,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "ffc8dd0d-a2",
-    "started_at": "2026-12-09T00:18:07.335156+09:00",
-    "status": "NO_DATA"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-09T00:13:07.196066+09:00",
-    "duration_seconds": 20.244463,
-    "ended_at": "2026-12-09T00:13:06.825855+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10330,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "c9dc0654-a1",
-    "started_at": "2026-12-09T00:12:46.581392+09:00",
     "status": "FAILED"
   }
 ]
