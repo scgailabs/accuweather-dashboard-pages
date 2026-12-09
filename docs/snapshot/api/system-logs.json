@@ -1,6 +1,58 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-10T08:15:04.930237+09:00",
+    "duration_seconds": 0.463827,
+    "ended_at": "2026-12-10T08:15:04.518120+09:00",
+    "error_message": "kma_daily crawl completed. 1 records saved. attempt=1",
+    "id": 10435,
+    "job_name": "kma_daily",
+    "rows_inserted": 1,
+    "run_id": "cd72ad1a-a1",
+    "started_at": "2026-12-10T08:15:04.054293+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-10T08:15:03.977040+09:00",
+    "duration_seconds": 10.164453,
+    "ended_at": "2026-12-10T08:15:03.460707+09:00",
+    "error_message": "daily crawl completed. 15 records saved. attempt=1",
+    "id": 10434,
+    "job_name": "daily",
+    "rows_inserted": 15,
+    "run_id": "ef401326-a1",
+    "started_at": "2026-12-10T08:14:53.296254+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-10T08:08:43.549112+09:00",
+    "duration_seconds": 0.366808,
+    "ended_at": "2026-12-10T08:08:43.087320+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 10433,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "9df36a43-a1",
+    "started_at": "2026-12-10T08:08:42.720512+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-10T08:08:42.600552+09:00",
+    "duration_seconds": 46.947304,
+    "ended_at": "2026-12-10T08:08:42.142209+09:00",
+    "error_message": "hourly crawl completed. 87 records saved. attempt=1",
+    "id": 10432,
+    "job_name": "hourly",
+    "rows_inserted": 87,
+    "run_id": "1249857d-a1",
+    "started_at": "2026-12-10T08:07:55.194906+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-10T07:05:59.938282+09:00",
     "duration_seconds": 0.262761,
     "ended_at": "2026-12-10T07:05:59.540354+09:00",
@@ -1246,57 +1298,5 @@
     "run_id": "d469c548-a1",
     "started_at": "2026-12-09T02:05:43.172823+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-09T01:11:45.871512+09:00",
-    "duration_seconds": 0.428565,
-    "ended_at": "2026-12-09T01:11:45.358663+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 10335,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "run_id": "015c54c6-a2",
-    "started_at": "2026-12-09T01:11:44.930098+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-09T01:06:44.790409+09:00",
-    "duration_seconds": 20.257193,
-    "ended_at": "2026-12-09T01:06:44.392477+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10334,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "b734a331-a1",
-    "started_at": "2026-12-09T01:06:24.135285+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-09T01:06:24.010137+09:00",
-    "duration_seconds": 49.274796,
-    "ended_at": "2026-12-09T01:06:23.640705+09:00",
-    "error_message": "hourly crawl completed. 94 records saved. attempt=1",
-    "id": 10333,
-    "job_name": "hourly",
-    "rows_inserted": 94,
-    "run_id": "edb45373-a1",
-    "started_at": "2026-12-09T01:05:34.365910+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-09T00:23:28.957226+09:00",
-    "duration_seconds": 20.24844,
-    "ended_at": "2026-12-09T00:23:28.597198+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "id": 10332,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "0bd93f47-a3",
-    "started_at": "2026-12-09T00:23:08.348758+09:00",
-    "status": "FAILED"
   }
 ]
