@@ -1,5 +1,55 @@
 [
   {
+    "created_at": "2026-12-09T09:16:35.681353+09:00",
+    "ended_at": "2026-12-09T09:16:35.312883+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=3",
+    "id": 10368,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "started_at": "2026-12-09T09:16:27.272780+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-09T09:11:27.132300+09:00",
+    "ended_at": "2026-12-09T09:11:26.749302+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "id": 10367,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "started_at": "2026-12-09T09:11:06.580893+09:00",
+    "status": "FAILED"
+  },
+  {
+    "created_at": "2026-12-09T09:06:06.541044+09:00",
+    "ended_at": "2026-12-09T09:06:06.064691+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
+    "id": 10366,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "started_at": "2026-12-09T09:05:45.816438+09:00",
+    "status": "FAILED"
+  },
+  {
+    "created_at": "2026-12-09T09:05:45.690658+09:00",
+    "ended_at": "2026-12-09T09:05:45.316204+09:00",
+    "error_message": "hourly crawl completed. 86 records saved. attempt=1",
+    "id": 10365,
+    "job_name": "hourly",
+    "rows_inserted": 86,
+    "started_at": "2026-12-09T09:04:56.865219+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-09T08:24:23.836948+09:00",
+    "ended_at": "2026-12-09T08:24:23.470988+09:00",
+    "error_message": "kma_daily crawl completed. 1 records saved. attempt=3",
+    "id": 10364,
+    "job_name": "kma_daily",
+    "rows_inserted": 1,
+    "started_at": "2026-12-09T08:24:22.545177+09:00",
+    "status": "SUCCESS"
+  },
+  {
     "created_at": "2026-12-09T08:19:22.407282+09:00",
     "ended_at": "2026-12-09T08:19:21.994745+09:00",
     "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
@@ -447,56 +497,6 @@
     "job_name": "hourly",
     "rows_inserted": 74,
     "started_at": "2026-12-08T21:05:46.280008+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-08T20:25:47.524955+09:00",
-    "ended_at": "2026-12-08T20:25:47.151508+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "id": 10318,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "started_at": "2026-12-08T20:25:26.902276+09:00",
-    "status": "FAILED"
-  },
-  {
-    "created_at": "2026-12-08T20:20:26.795911+09:00",
-    "ended_at": "2026-12-08T20:20:26.373287+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
-    "id": 10317,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "started_at": "2026-12-08T20:20:06.162383+09:00",
-    "status": "FAILED"
-  },
-  {
-    "created_at": "2026-12-08T20:15:06.023445+09:00",
-    "ended_at": "2026-12-08T20:15:05.655118+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10316,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "started_at": "2026-12-08T20:14:45.458579+09:00",
-    "status": "FAILED"
-  },
-  {
-    "created_at": "2026-12-08T20:14:45.383424+09:00",
-    "ended_at": "2026-12-08T20:14:44.928449+09:00",
-    "error_message": "daily crawl completed. 15 records saved. attempt=1",
-    "id": 10315,
-    "job_name": "daily",
-    "rows_inserted": 15,
-    "started_at": "2026-12-08T20:14:35.066325+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-08T20:13:22.365226+09:00",
-    "ended_at": "2026-12-08T20:13:21.840271+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 10314,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "started_at": "2026-12-08T20:13:21.487887+09:00",
     "status": "SUCCESS"
   }
 ]
