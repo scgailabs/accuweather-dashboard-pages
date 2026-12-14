@@ -1,39 +1,9 @@
 [
   {
-    "cnt": 1,
-    "job_name": "daily",
-    "last_error": null,
-    "last_event_at": "2026-12-07T20:15:09.909750+09:00",
-    "status": "SUCCESS",
-    "target_range_sample": null,
-    "time_slot": "2026-12-07T20:00:00+09:00",
-    "total_rows": 15
-  },
-  {
-    "cnt": 1,
-    "job_name": "hourly",
-    "last_error": null,
-    "last_event_at": "2026-12-07T20:07:45.866251+09:00",
-    "status": "SUCCESS",
-    "target_range_sample": null,
-    "time_slot": "2026-12-07T20:00:00+09:00",
-    "total_rows": 75
-  },
-  {
-    "cnt": 3,
+    "cnt": 2,
     "job_name": "kma_daily",
     "last_error": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
     "last_event_at": "2026-12-07T20:26:12.232802+09:00",
-    "status": "FAILED",
-    "target_range_sample": null,
-    "time_slot": "2026-12-07T20:00:00+09:00",
-    "total_rows": 0
-  },
-  {
-    "cnt": 3,
-    "job_name": "kma_hourly",
-    "last_error": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "last_event_at": "2026-12-07T20:18:50.564994+09:00",
     "status": "FAILED",
     "target_range_sample": null,
     "time_slot": "2026-12-07T20:00:00+09:00",
@@ -4267,6 +4237,46 @@
     "status": "SUCCESS",
     "target_range_sample": null,
     "time_slot": "2026-12-14T19:00:00+09:00",
+    "total_rows": 1
+  },
+  {
+    "cnt": 1,
+    "job_name": "daily",
+    "last_error": null,
+    "last_event_at": "2026-12-14T20:13:05.655469+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2026-12-14T20:00:00+09:00",
+    "total_rows": 15
+  },
+  {
+    "cnt": 1,
+    "job_name": "hourly",
+    "last_error": null,
+    "last_event_at": "2026-12-14T20:07:31.131584+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2026-12-14T20:00:00+09:00",
+    "total_rows": 75
+  },
+  {
+    "cnt": 1,
+    "job_name": "kma_daily",
+    "last_error": null,
+    "last_event_at": "2026-12-14T20:13:06.907973+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2026-12-14T20:00:00+09:00",
+    "total_rows": 1
+  },
+  {
+    "cnt": 1,
+    "job_name": "kma_hourly",
+    "last_error": null,
+    "last_event_at": "2026-12-14T20:07:32.027938+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2026-12-14T20:00:00+09:00",
     "total_rows": 1
   }
 ]
