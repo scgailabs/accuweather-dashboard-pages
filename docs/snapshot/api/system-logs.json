@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-15T07:08:46.245421+09:00",
+    "duration_seconds": 0.267901,
+    "ended_at": "2026-12-15T07:08:45.833818+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 10811,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "dbe295b6-a1",
+    "started_at": "2026-12-15T07:08:45.565917+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-15T07:08:45.447442+09:00",
+    "duration_seconds": 52.667953,
+    "ended_at": "2026-12-15T07:08:45.088155+09:00",
+    "error_message": "hourly crawl completed. 88 records saved. attempt=1",
+    "id": 10810,
+    "job_name": "hourly",
+    "rows_inserted": 88,
+    "run_id": "0cff0ada-a1",
+    "started_at": "2026-12-15T07:07:52.420202+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-15T06:11:22.229571+09:00",
     "duration_seconds": 0.36165,
     "ended_at": "2026-12-15T06:11:21.862937+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "bca93a3b-a1",
     "started_at": "2026-12-14T00:03:23.047839+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-13T23:31:04.668184+09:00",
-    "duration_seconds": 64.208275,
-    "ended_at": "2026-12-13T23:31:04.247169+09:00",
-    "error_message": "monthly crawl completed. 14 records saved. attempt=1",
-    "id": 10711,
-    "job_name": "monthly",
-    "rows_inserted": 14,
-    "run_id": "edc36282-a1",
-    "started_at": "2026-12-13T23:30:00.038894+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-13T23:14:40.479955+09:00",
-    "duration_seconds": 20.226198,
-    "ended_at": "2026-12-13T23:14:39.944259+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
-    "id": 10710,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "ab3f7a44-a3",
-    "started_at": "2026-12-13T23:14:19.718061+09:00",
-    "status": "FAILED"
   }
 ]
