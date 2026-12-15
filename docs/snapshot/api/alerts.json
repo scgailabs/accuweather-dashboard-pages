@@ -1,5 +1,93 @@
 [
   {
+    "alert_type": "FAILURE",
+    "created_at": "2026-12-16T00:19:51.569058+09:00",
+    "id": 11230,
+    "job_name": "kma_daily",
+    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "sent_at": "2026-12-16T00:19:51.569058+09:00",
+    "sent_to": "discord",
+    "severity": "CRITICAL",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "FAILURE",
+    "created_at": "2026-12-16T00:15:36.410486+09:00",
+    "id": 11229,
+    "job_name": "kma_hourly",
+    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=3",
+    "sent_at": "2026-12-16T00:15:36.410486+09:00",
+    "sent_to": "discord",
+    "severity": "CRITICAL",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "NO_DATA",
+    "created_at": "2026-12-16T00:14:30.627499+09:00",
+    "id": 11228,
+    "job_name": "kma_daily",
+    "message": "0 records saved. Duration: 0.3s (attempt=1)",
+    "sent_at": "2026-12-16T00:14:30.627499+09:00",
+    "sent_to": "discord",
+    "severity": "WARNING",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "SUCCESS",
+    "created_at": "2026-12-16T00:14:29.888183+09:00",
+    "id": 11227,
+    "job_name": "daily",
+    "message": "Saved 15 records in 10.8s (attempt=1)",
+    "sent_at": "2026-12-16T00:14:29.888183+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "FAILURE",
+    "created_at": "2026-12-16T00:10:15.685547+09:00",
+    "id": 11226,
+    "job_name": "kma_hourly",
+    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "sent_at": "2026-12-16T00:10:15.685547+09:00",
+    "sent_to": "discord",
+    "severity": "CRITICAL",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "FAILURE",
+    "created_at": "2026-12-16T00:04:54.828017+09:00",
+    "id": 11225,
+    "job_name": "kma_hourly",
+    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
+    "sent_at": "2026-12-16T00:04:54.828017+09:00",
+    "sent_to": "discord",
+    "severity": "CRITICAL",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "SUCCESS",
+    "created_at": "2026-12-16T00:04:34.027013+09:00",
+    "id": 11224,
+    "job_name": "hourly",
+    "message": "Saved 95 records in 51.9s (attempt=1)",
+    "sent_at": "2026-12-16T00:04:34.027013+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "SUCCESS",
+    "created_at": "2026-12-15T23:31:04.834567+09:00",
+    "id": 11223,
+    "job_name": "monthly",
+    "message": "Saved 14 records in 64.4s (attempt=1)",
+    "sent_at": "2026-12-15T23:31:04.834567+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
     "alert_type": "SUCCESS",
     "created_at": "2026-12-15T23:05:52.734492+09:00",
     "id": 11222,
@@ -457,94 +545,6 @@
     "job_name": "kma_hourly",
     "message": "kma_hourly recovered from failure.",
     "sent_at": "2026-12-15T11:10:50.556467+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "FAILURE",
-    "created_at": "2026-12-15T11:05:49.535224+09:00",
-    "id": 11180,
-    "job_name": "kma_hourly",
-    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "sent_at": "2026-12-15T11:05:49.535224+09:00",
-    "sent_to": "discord",
-    "severity": "CRITICAL",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-15T11:05:28.638271+09:00",
-    "id": 11179,
-    "job_name": "hourly",
-    "message": "Saved 84 records in 51.1s (attempt=1)",
-    "sent_at": "2026-12-15T11:05:28.638271+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-15T10:06:41.459499+09:00",
-    "id": 11178,
-    "job_name": "kma_hourly",
-    "message": "Saved 1 records in 0.3s (attempt=1)",
-    "sent_at": "2026-12-15T10:06:41.459499+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-15T10:06:40.635515+09:00",
-    "id": 11177,
-    "job_name": "hourly",
-    "message": "Saved 85 records in 56.0s (attempt=1)",
-    "sent_at": "2026-12-15T10:06:40.635515+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-15T09:08:31.493726+09:00",
-    "id": 11176,
-    "job_name": "kma_hourly",
-    "message": "Saved 1 records in 0.2s (attempt=2)",
-    "sent_at": "2026-12-15T09:08:31.493726+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "RECOVERY",
-    "created_at": "2026-12-15T09:08:31.491051+09:00",
-    "id": 11175,
-    "job_name": "kma_hourly",
-    "message": "kma_hourly recovered from failure.",
-    "sent_at": "2026-12-15T09:08:31.491051+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "FAILURE",
-    "created_at": "2026-12-15T09:03:30.755615+09:00",
-    "id": 11174,
-    "job_name": "kma_hourly",
-    "message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "sent_at": "2026-12-15T09:03:30.755615+09:00",
-    "sent_to": "discord",
-    "severity": "CRITICAL",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-15T09:03:10.047473+09:00",
-    "id": 11173,
-    "job_name": "hourly",
-    "message": "Saved 86 records in 48.5s (attempt=1)",
-    "sent_at": "2026-12-15T09:03:10.047473+09:00",
     "sent_to": "discord",
     "severity": "INFO",
     "status": "SENT"
