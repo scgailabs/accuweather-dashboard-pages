@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-16T22:08:46.501941+09:00",
+    "duration_seconds": 0.370391,
+    "ended_at": "2026-12-16T22:08:46.104147+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 10936,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "47f52a25-a1",
+    "started_at": "2026-12-16T22:08:45.733756+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-16T22:08:45.599917+09:00",
+    "duration_seconds": 52.944324,
+    "ended_at": "2026-12-16T22:08:45.134561+09:00",
+    "error_message": "hourly crawl completed. 73 records saved. attempt=1",
+    "id": 10935,
+    "job_name": "hourly",
+    "rows_inserted": 73,
+    "run_id": "3ccb695a-a1",
+    "started_at": "2026-12-16T22:07:52.190237+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-16T21:04:59.403187+09:00",
     "duration_seconds": 0.217159,
     "ended_at": "2026-12-16T21:04:59.035417+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "675f2ee1-a1",
     "started_at": "2026-12-15T16:06:05.599258+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-15T15:13:31.300510+09:00",
-    "duration_seconds": 0.383823,
-    "ended_at": "2026-12-15T15:13:30.846456+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 10836,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "run_id": "b758cff1-a2",
-    "started_at": "2026-12-15T15:13:30.462633+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-15T15:08:30.423325+09:00",
-    "duration_seconds": 20.19413,
-    "ended_at": "2026-12-15T15:08:30.028305+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10835,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "66390bbc-a1",
-    "started_at": "2026-12-15T15:08:09.834175+09:00",
-    "status": "FAILED"
   }
 ]
