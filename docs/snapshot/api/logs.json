@@ -1,5 +1,55 @@
 [
   {
+    "created_at": "2026-12-18T08:17:41.168810+09:00",
+    "ended_at": "2026-12-18T08:17:40.808265+09:00",
+    "error_message": "kma_daily crawl completed. 1 records saved. attempt=2",
+    "id": 11033,
+    "job_name": "kma_daily",
+    "rows_inserted": 1,
+    "started_at": "2026-12-18T08:17:40.435041+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-18T08:12:40.295808+09:00",
+    "ended_at": "2026-12-18T08:12:39.940041+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
+    "id": 11032,
+    "job_name": "kma_daily",
+    "rows_inserted": 0,
+    "started_at": "2026-12-18T08:12:19.688216+09:00",
+    "status": "FAILED"
+  },
+  {
+    "created_at": "2026-12-18T08:12:19.617339+09:00",
+    "ended_at": "2026-12-18T08:12:19.237157+09:00",
+    "error_message": "daily crawl completed. 15 records saved. attempt=1",
+    "id": 11031,
+    "job_name": "daily",
+    "rows_inserted": 15,
+    "started_at": "2026-12-18T08:12:11.373442+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-18T08:06:48.961878+09:00",
+    "ended_at": "2026-12-18T08:06:48.556547+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11030,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "started_at": "2026-12-18T08:06:48.325665+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-18T08:06:48.196244+09:00",
+    "ended_at": "2026-12-18T08:06:47.819730+09:00",
+    "error_message": "hourly crawl completed. 87 records saved. attempt=1",
+    "id": 11029,
+    "job_name": "hourly",
+    "rows_inserted": 87,
+    "started_at": "2026-12-18T08:05:52.522219+09:00",
+    "status": "SUCCESS"
+  },
+  {
     "created_at": "2026-12-18T07:08:28.463502+09:00",
     "ended_at": "2026-12-18T07:08:28.113021+09:00",
     "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
@@ -448,55 +498,5 @@
     "rows_inserted": 1,
     "started_at": "2026-12-17T15:05:01.570450+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-17T15:05:01.438945+09:00",
-    "ended_at": "2026-12-17T15:05:01.053164+09:00",
-    "error_message": "hourly crawl completed. 80 records saved. attempt=1",
-    "id": 10983,
-    "job_name": "hourly",
-    "rows_inserted": 80,
-    "started_at": "2026-12-17T15:04:04.578989+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-17T14:07:09.391022+09:00",
-    "ended_at": "2026-12-17T14:07:08.944756+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
-    "id": 10982,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "started_at": "2026-12-17T14:07:08.635383+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-17T14:07:08.501980+09:00",
-    "ended_at": "2026-12-17T14:07:08.127698+09:00",
-    "error_message": "hourly crawl completed. 81 records saved. attempt=1",
-    "id": 10981,
-    "job_name": "hourly",
-    "rows_inserted": 81,
-    "started_at": "2026-12-17T14:06:13.307912+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-17T13:08:43.061983+09:00",
-    "ended_at": "2026-12-17T13:08:42.619183+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 10980,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "started_at": "2026-12-17T13:08:42.318269+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-17T13:03:42.201429+09:00",
-    "ended_at": "2026-12-17T13:03:41.542344+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Max retries exceeded with url: /api/typ01/url/kma_sfctm2.php?tm=&stn=108&authKey=[redacted] (Caused by NameResolutionError(\"HTTPSConnection(host='apihub.kma.go.kr', port=443): Failed to resolve 'apihub.kma.go.kr' ([Errno -5] No address associated with hostname)\")) attempt=1",
-    "id": 10979,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "started_at": "2026-12-17T13:03:33.512816+09:00",
-    "status": "FAILED"
   }
 ]
