@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-18T14:06:41.979092+09:00",
+    "duration_seconds": 0.427859,
+    "ended_at": "2026-12-18T14:06:41.504352+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11050,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "e8444f37-a1",
+    "started_at": "2026-12-18T14:06:41.076493+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-18T14:06:40.949064+09:00",
+    "duration_seconds": 56.33917,
+    "ended_at": "2026-12-18T14:06:40.510750+09:00",
+    "error_message": "hourly crawl completed. 81 records saved. attempt=1",
+    "id": 11049,
+    "job_name": "hourly",
+    "rows_inserted": 81,
+    "run_id": "3423b0b3-a1",
+    "started_at": "2026-12-18T14:05:44.171582+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-18T13:04:42.986619+09:00",
     "duration_seconds": 0.262713,
     "ended_at": "2026-12-18T13:04:41.876260+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "88f8a963-a1",
     "started_at": "2026-12-17T03:06:50.080058+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-17T02:10:35.810520+09:00",
-    "duration_seconds": 0.370097,
-    "ended_at": "2026-12-17T02:10:35.400234+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 10950,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "run_id": "a96d7a42-a2",
-    "started_at": "2026-12-17T02:10:35.030137+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-17T02:05:34.890236+09:00",
-    "duration_seconds": 20.21048,
-    "ended_at": "2026-12-17T02:05:34.475139+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 10949,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "e303c145-a1",
-    "started_at": "2026-12-17T02:05:14.264659+09:00",
-    "status": "FAILED"
   }
 ]
