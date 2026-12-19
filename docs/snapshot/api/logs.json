@@ -1,5 +1,35 @@
 [
   {
+    "created_at": "2026-12-20T01:05:42.715825+09:00",
+    "ended_at": "2026-12-20T01:05:42.319903+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11153,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "started_at": "2026-12-20T01:05:41.858193+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-20T01:05:41.734183+09:00",
+    "ended_at": "2026-12-20T01:05:41.338342+09:00",
+    "error_message": "hourly crawl completed. 94 records saved. attempt=1",
+    "id": 11152,
+    "job_name": "hourly",
+    "rows_inserted": 94,
+    "started_at": "2026-12-20T01:04:46.149161+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-20T00:23:18.372311+09:00",
+    "ended_at": "2026-12-20T00:23:17.957024+09:00",
+    "error_message": "kma_daily crawl completed. 1 records saved. attempt=3",
+    "id": 11151,
+    "job_name": "kma_daily",
+    "rows_inserted": 1,
+    "started_at": "2026-12-20T00:23:17.624883+09:00",
+    "status": "SUCCESS"
+  },
+  {
     "created_at": "2026-12-20T00:18:17.486973+09:00",
     "ended_at": "2026-12-20T00:18:17.111552+09:00",
     "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
@@ -467,36 +497,6 @@
     "job_name": "kma_daily",
     "rows_inserted": 1,
     "started_at": "2026-12-19T08:13:38.995268+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-19T08:13:38.916000+09:00",
-    "ended_at": "2026-12-19T08:13:38.447169+09:00",
-    "error_message": "daily crawl completed. 15 records saved. attempt=1",
-    "id": 11103,
-    "job_name": "daily",
-    "rows_inserted": 15,
-    "started_at": "2026-12-19T08:13:30.198476+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-19T08:07:09.006031+09:00",
-    "ended_at": "2026-12-19T08:07:08.558950+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
-    "id": 11102,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "started_at": "2026-12-19T08:07:08.194625+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-19T08:07:08.061344+09:00",
-    "ended_at": "2026-12-19T08:07:07.624648+09:00",
-    "error_message": "hourly crawl completed. 87 records saved. attempt=1",
-    "id": 11101,
-    "job_name": "hourly",
-    "rows_inserted": 87,
-    "started_at": "2026-12-19T08:06:11.989209+09:00",
     "status": "SUCCESS"
   }
 ]
