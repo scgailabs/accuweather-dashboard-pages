@@ -1,5 +1,45 @@
 [
   {
+    "created_at": "2026-12-21T02:16:00.961515+09:00",
+    "ended_at": "2026-12-21T02:16:00.556973+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=3",
+    "id": 11222,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "started_at": "2026-12-21T02:16:00.138672+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2026-12-21T02:11:00.055830+09:00",
+    "ended_at": "2026-12-21T02:10:59.421393+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
+    "id": 11221,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "started_at": "2026-12-21T02:10:39.158261+09:00",
+    "status": "FAILED"
+  },
+  {
+    "created_at": "2026-12-21T02:05:39.079121+09:00",
+    "ended_at": "2026-12-21T02:05:38.400014+09:00",
+    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
+    "id": 11220,
+    "job_name": "kma_hourly",
+    "rows_inserted": 0,
+    "started_at": "2026-12-21T02:05:18.153423+09:00",
+    "status": "FAILED"
+  },
+  {
+    "created_at": "2026-12-21T02:05:18.029889+09:00",
+    "ended_at": "2026-12-21T02:05:17.020919+09:00",
+    "error_message": "hourly crawl completed. 93 records saved. attempt=1",
+    "id": 11219,
+    "job_name": "hourly",
+    "rows_inserted": 93,
+    "started_at": "2026-12-21T02:04:23.385717+09:00",
+    "status": "SUCCESS"
+  },
+  {
     "created_at": "2026-12-21T01:08:03.221367+09:00",
     "ended_at": "2026-12-21T01:08:02.834171+09:00",
     "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
@@ -457,46 +497,6 @@
     "job_name": "hourly",
     "rows_inserted": 86,
     "started_at": "2026-12-20T09:05:40.930072+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-20T08:14:48.311362+09:00",
-    "ended_at": "2026-12-20T08:14:47.826614+09:00",
-    "error_message": "kma_daily crawl completed. 1 records saved. attempt=1",
-    "id": 11172,
-    "job_name": "kma_daily",
-    "rows_inserted": 1,
-    "started_at": "2026-12-20T08:14:47.521976+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-20T08:14:47.443161+09:00",
-    "ended_at": "2026-12-20T08:14:47.092574+09:00",
-    "error_message": "daily crawl completed. 15 records saved. attempt=1",
-    "id": 11171,
-    "job_name": "daily",
-    "rows_inserted": 15,
-    "started_at": "2026-12-20T08:14:38.853264+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-20T08:03:53.268472+09:00",
-    "ended_at": "2026-12-20T08:03:52.851301+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
-    "id": 11170,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "started_at": "2026-12-20T08:03:52.585489+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-20T08:03:52.454100+09:00",
-    "ended_at": "2026-12-20T08:03:52.043568+09:00",
-    "error_message": "hourly crawl completed. 87 records saved. attempt=1",
-    "id": 11169,
-    "job_name": "hourly",
-    "rows_inserted": 87,
-    "started_at": "2026-12-20T08:02:58.178001+09:00",
     "status": "SUCCESS"
   }
 ]
