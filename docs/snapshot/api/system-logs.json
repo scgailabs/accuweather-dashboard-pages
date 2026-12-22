@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-22T13:05:55.471769+09:00",
+    "duration_seconds": 0.333791,
+    "ended_at": "2026-12-22T13:05:55.110836+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11316,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "c85bc25a-a1",
+    "started_at": "2026-12-22T13:05:54.777045+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-22T13:05:54.647418+09:00",
+    "duration_seconds": 51.816425,
+    "ended_at": "2026-12-22T13:05:53.622630+09:00",
+    "error_message": "hourly crawl completed. 82 records saved. attempt=1",
+    "id": 11315,
+    "job_name": "hourly",
+    "rows_inserted": 82,
+    "run_id": "40a585a9-a1",
+    "started_at": "2026-12-22T13:05:01.806205+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-22T12:13:35.972082+09:00",
     "duration_seconds": 0.361386,
     "ended_at": "2026-12-22T12:13:35.436144+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "4ed77da3-a1",
     "started_at": "2026-12-21T01:07:06.956303+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-21T00:23:13.558757+09:00",
-    "duration_seconds": 0.372684,
-    "ended_at": "2026-12-21T00:23:13.169840+09:00",
-    "error_message": "kma_daily crawl completed. 1 records saved. attempt=3",
-    "id": 11216,
-    "job_name": "kma_daily",
-    "rows_inserted": 1,
-    "run_id": "a28df411-a3",
-    "started_at": "2026-12-21T00:23:12.797156+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-21T00:18:12.659926+09:00",
-    "duration_seconds": 0.364764,
-    "ended_at": "2026-12-21T00:18:12.278799+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
-    "id": 11215,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "267a495e-a2",
-    "started_at": "2026-12-21T00:18:11.914035+09:00",
-    "status": "NO_DATA"
   }
 ]
