@@ -1,6 +1,58 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-24T12:12:41.247305+09:00",
+    "duration_seconds": 0.274682,
+    "ended_at": "2026-12-24T12:12:40.859350+09:00",
+    "error_message": "kma_daily crawl completed. 1 records saved. attempt=1",
+    "id": 11447,
+    "job_name": "kma_daily",
+    "rows_inserted": 1,
+    "run_id": "ffc9829e-a1",
+    "started_at": "2026-12-24T12:12:40.584668+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-24T12:12:40.509671+09:00",
+    "duration_seconds": 8.540941,
+    "ended_at": "2026-12-24T12:12:40.152148+09:00",
+    "error_message": "daily crawl completed. 15 records saved. attempt=1",
+    "id": 11446,
+    "job_name": "daily",
+    "rows_inserted": 15,
+    "run_id": "3d4132fc-a1",
+    "started_at": "2026-12-24T12:12:31.611207+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-24T12:04:46.024501+09:00",
+    "duration_seconds": 0.469443,
+    "ended_at": "2026-12-24T12:04:45.338551+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11445,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "743e377c-a1",
+    "started_at": "2026-12-24T12:04:44.869108+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-24T12:04:44.742065+09:00",
+    "duration_seconds": 50.376846,
+    "ended_at": "2026-12-24T12:04:44.337714+09:00",
+    "error_message": "hourly crawl completed. 83 records saved. attempt=1",
+    "id": 11444,
+    "job_name": "hourly",
+    "rows_inserted": 83,
+    "run_id": "3a09f882-a1",
+    "started_at": "2026-12-24T12:03:53.960867+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-24T11:08:15.079327+09:00",
     "duration_seconds": 0.291446,
     "ended_at": "2026-12-24T11:08:14.524518+09:00",
@@ -1245,58 +1297,6 @@
     "rows_inserted": 94,
     "run_id": "46643898-a1",
     "started_at": "2026-12-23T01:05:44.419289+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-23T00:22:59.266933+09:00",
-    "duration_seconds": 0.33646,
-    "ended_at": "2026-12-23T00:22:58.835764+09:00",
-    "error_message": "kma_daily crawl completed. 1 records saved. attempt=3",
-    "id": 11347,
-    "job_name": "kma_daily",
-    "rows_inserted": 1,
-    "run_id": "23c6f805-a3",
-    "started_at": "2026-12-23T00:22:58.499304+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-23T00:17:58.361290+09:00",
-    "duration_seconds": 0.335458,
-    "ended_at": "2026-12-23T00:17:57.317747+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=2",
-    "id": 11346,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "930b0297-a2",
-    "started_at": "2026-12-23T00:17:56.982289+09:00",
-    "status": "NO_DATA"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-23T00:12:56.882531+09:00",
-    "duration_seconds": 0.345402,
-    "ended_at": "2026-12-23T00:12:56.462661+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=1",
-    "id": 11345,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "607816d4-a1",
-    "started_at": "2026-12-23T00:12:56.117259+09:00",
-    "status": "NO_DATA"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-23T00:12:56.041291+09:00",
-    "duration_seconds": 8.610711,
-    "ended_at": "2026-12-23T00:12:55.630199+09:00",
-    "error_message": "daily crawl completed. 15 records saved. attempt=1",
-    "id": 11344,
-    "job_name": "daily",
-    "rows_inserted": 15,
-    "run_id": "7502c6e4-a1",
-    "started_at": "2026-12-23T00:12:47.019488+09:00",
     "status": "SUCCESS"
   }
 ]
