@@ -1,6 +1,28 @@
 [
   {
     "alert_type": "SUCCESS",
+    "created_at": "2026-12-24T21:04:20.703717+09:00",
+    "id": 11874,
+    "job_name": "kma_hourly",
+    "message": "Saved 1 records in 0.3s (attempt=1)",
+    "sent_at": "2026-12-24T21:04:20.703717+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "SUCCESS",
+    "created_at": "2026-12-24T21:04:19.903390+09:00",
+    "id": 11873,
+    "job_name": "hourly",
+    "message": "Saved 74 records in 58.8s (attempt=1)",
+    "sent_at": "2026-12-24T21:04:19.903390+09:00",
+    "sent_to": "discord",
+    "severity": "INFO",
+    "status": "SENT"
+  },
+  {
+    "alert_type": "SUCCESS",
     "created_at": "2026-12-24T20:15:05.710882+09:00",
     "id": 11872,
     "job_name": "kma_daily",
@@ -523,28 +545,6 @@
     "job_name": "hourly",
     "message": "Saved 91 records in 56.3s (attempt=1)",
     "sent_at": "2026-12-24T04:03:53.926249+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "SUCCESS",
-    "created_at": "2026-12-24T03:12:26.027416+09:00",
-    "id": 11824,
-    "job_name": "kma_hourly",
-    "message": "Saved 1 records in 0.4s (attempt=2)",
-    "sent_at": "2026-12-24T03:12:26.027416+09:00",
-    "sent_to": "discord",
-    "severity": "INFO",
-    "status": "SENT"
-  },
-  {
-    "alert_type": "RECOVERY",
-    "created_at": "2026-12-24T03:12:26.024780+09:00",
-    "id": 11823,
-    "job_name": "kma_hourly",
-    "message": "kma_hourly recovered from failure.",
-    "sent_at": "2026-12-24T03:12:26.024780+09:00",
     "sent_to": "discord",
     "severity": "INFO",
     "status": "SENT"
