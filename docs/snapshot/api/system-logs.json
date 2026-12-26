@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-26T19:04:00.347351+09:00",
+    "duration_seconds": 0.341779,
+    "ended_at": "2026-12-26T19:03:59.863683+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11602,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "bd7787c1-a1",
+    "started_at": "2026-12-26T19:03:59.521904+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-26T19:03:59.407994+09:00",
+    "duration_seconds": 56.524006,
+    "ended_at": "2026-12-26T19:03:59.035830+09:00",
+    "error_message": "hourly crawl completed. 76 records saved. attempt=1",
+    "id": 11601,
+    "job_name": "hourly",
+    "rows_inserted": 76,
+    "run_id": "98485c81-a1",
+    "started_at": "2026-12-26T19:03:02.511824+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-26T18:06:49.472008+09:00",
     "duration_seconds": 0.304084,
     "ended_at": "2026-12-26T18:06:49.108659+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "86d5114b-a1",
     "started_at": "2026-12-25T08:06:22.839756+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-25T07:10:52.010278+09:00",
-    "duration_seconds": 0.448194,
-    "ended_at": "2026-12-25T07:10:51.592279+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 11502,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "run_id": "75ab69ae-a2",
-    "started_at": "2026-12-25T07:10:51.144085+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-25T07:05:51.003178+09:00",
-    "duration_seconds": 20.220379,
-    "ended_at": "2026-12-25T07:05:50.610494+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 11501,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "d0645acd-a1",
-    "started_at": "2026-12-25T07:05:30.390116+09:00",
-    "status": "FAILED"
   }
 ]
