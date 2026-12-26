@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-26T11:08:11.530306+09:00",
+    "duration_seconds": 0.353453,
+    "ended_at": "2026-12-26T11:08:10.709571+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11582,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "47dc5389-a1",
+    "started_at": "2026-12-26T11:08:10.356118+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-26T11:08:10.235408+09:00",
+    "duration_seconds": 49.176403,
+    "ended_at": "2026-12-26T11:08:09.863036+09:00",
+    "error_message": "hourly crawl completed. 84 records saved. attempt=1",
+    "id": 11581,
+    "job_name": "hourly",
+    "rows_inserted": 84,
+    "run_id": "f7632f0c-a1",
+    "started_at": "2026-12-26T11:07:20.686633+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-26T10:03:33.146428+09:00",
     "duration_seconds": 0.243016,
     "ended_at": "2026-12-26T10:03:32.698998+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "8e896868-a3",
     "started_at": "2026-12-25T00:23:53.719305+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-25T00:18:53.580837+09:00",
-    "duration_seconds": 20.232038,
-    "ended_at": "2026-12-25T00:18:52.452608+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=2",
-    "id": 11482,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "d0b13bd1-a2",
-    "started_at": "2026-12-25T00:18:32.220570+09:00",
-    "status": "FAILED"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-25T00:13:32.084157+09:00",
-    "duration_seconds": 0.349556,
-    "ended_at": "2026-12-25T00:13:31.683782+09:00",
-    "error_message": "Crawl completed but 0 records saved. Possible bot block or selector mismatch. attempt=1",
-    "id": 11481,
-    "job_name": "kma_daily",
-    "rows_inserted": 0,
-    "run_id": "e17aaec3-a1",
-    "started_at": "2026-12-25T00:13:31.334226+09:00",
-    "status": "NO_DATA"
   }
 ]
