@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-28T10:05:44.065948+09:00",
+    "duration_seconds": 5.443601,
+    "ended_at": "2026-12-28T10:05:43.721687+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11713,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "ae7a04eb-a1",
+    "started_at": "2026-12-28T10:05:38.278086+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-28T10:05:38.133955+09:00",
+    "duration_seconds": 51.67641,
+    "ended_at": "2026-12-28T10:05:37.748974+09:00",
+    "error_message": "hourly crawl completed. 85 records saved. attempt=1",
+    "id": 11712,
+    "job_name": "hourly",
+    "rows_inserted": 85,
+    "run_id": "23f62750-a1",
+    "started_at": "2026-12-28T10:04:46.072565+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-28T09:02:57.740779+09:00",
     "duration_seconds": 0.698635,
     "ended_at": "2026-12-28T09:02:57.303566+09:00",
@@ -1272,31 +1298,5 @@
     "run_id": "3b3342c7-a1",
     "started_at": "2026-12-26T23:30:00.038476+09:00",
     "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-26T23:12:02.822835+09:00",
-    "duration_seconds": 1.062394,
-    "ended_at": "2026-12-26T23:12:02.454956+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=2",
-    "id": 11613,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "run_id": "790029db-a2",
-    "started_at": "2026-12-26T23:12:01.392562+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-26T23:07:01.251152+09:00",
-    "duration_seconds": 20.225662,
-    "ended_at": "2026-12-26T23:07:00.847895+09:00",
-    "error_message": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "id": 11612,
-    "job_name": "kma_hourly",
-    "rows_inserted": 0,
-    "run_id": "f17de140-a1",
-    "started_at": "2026-12-26T23:06:40.622233+09:00",
-    "status": "FAILED"
   }
 ]
