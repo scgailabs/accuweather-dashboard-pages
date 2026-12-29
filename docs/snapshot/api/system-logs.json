@@ -1,6 +1,32 @@
 [
   {
     "alert_sent": true,
+    "created_at": "2026-12-29T23:07:12.487259+09:00",
+    "duration_seconds": 0.387825,
+    "ended_at": "2026-12-29T23:07:12.094285+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11816,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "run_id": "1fd5f01d-a1",
+    "started_at": "2026-12-29T23:07:11.706460+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
+    "created_at": "2026-12-29T23:07:11.582371+09:00",
+    "duration_seconds": 57.077145,
+    "ended_at": "2026-12-29T23:07:11.164260+09:00",
+    "error_message": "hourly crawl completed. 96 records saved. attempt=1",
+    "id": 11815,
+    "job_name": "hourly",
+    "rows_inserted": 96,
+    "run_id": "148386a2-a1",
+    "started_at": "2026-12-29T23:06:14.087114+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "alert_sent": true,
     "created_at": "2026-12-29T22:05:13.859268+09:00",
     "duration_seconds": 0.576137,
     "ended_at": "2026-12-29T22:05:13.449993+09:00",
@@ -1271,32 +1297,6 @@
     "rows_inserted": 1,
     "run_id": "1ef18cb3-a1",
     "started_at": "2026-12-28T12:03:16.358280+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-28T12:03:16.225150+09:00",
-    "duration_seconds": 49.117004,
-    "ended_at": "2026-12-28T12:03:15.744727+09:00",
-    "error_message": "hourly crawl completed. 83 records saved. attempt=1",
-    "id": 11716,
-    "job_name": "hourly",
-    "rows_inserted": 83,
-    "run_id": "8b2a63d8-a1",
-    "started_at": "2026-12-28T12:02:26.627722+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "alert_sent": true,
-    "created_at": "2026-12-28T11:04:39.907986+09:00",
-    "duration_seconds": 0.347557,
-    "ended_at": "2026-12-28T11:04:39.360423+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
-    "id": 11715,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "run_id": "e7488bf8-a1",
-    "started_at": "2026-12-28T11:04:39.012866+09:00",
     "status": "SUCCESS"
   }
 ]
