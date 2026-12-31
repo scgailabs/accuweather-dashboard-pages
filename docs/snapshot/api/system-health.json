@@ -11,21 +11,21 @@
     {
       "detail": "",
       "job_name": "hourly",
-      "last_seen_at": "2027-01-01T00:05:31.170707+09:00",
+      "last_seen_at": "2027-01-01T01:02:57.538080+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
     {
-      "detail": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20)",
+      "detail": "",
       "job_name": "kma_daily",
-      "last_seen_at": "2027-01-01T00:17:52.482458+09:00",
+      "last_seen_at": "2027-01-01T00:22:53.298909+09:00",
       "service_name": "accuweather-crawler",
-      "status": "ERROR"
+      "status": "IDLE"
     },
     {
       "detail": "",
       "job_name": "kma_hourly",
-      "last_seen_at": "2027-01-01T00:16:13.741739+09:00",
+      "last_seen_at": "2027-01-01T01:13:20.076525+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
@@ -42,13 +42,13 @@
       "last": "2027-01-01T00:12:30.093149+09:00"
     },
     "hourly": {
-      "last": "2027-01-01T00:05:22.888104+09:00"
+      "last": "2027-01-01T01:02:52.009784+09:00"
     },
     "kma_daily": {
-      "last": "2026-12-31T20:18:07.416414+09:00"
+      "last": "2027-01-01T00:22:52.829410+09:00"
     },
     "kma_hourly": {
-      "last": "2027-01-01T00:16:13.145956+09:00"
+      "last": "2027-01-01T01:13:19.570504+09:00"
     },
     "monthly": {
       "last": "2026-12-31T23:30:00.435054+09:00"
@@ -63,17 +63,17 @@
     "hourly": {
       "job_name": "hourly",
       "last_rows": 96,
-      "last_success_at": "2027-01-01T00:05:31.161780+09:00"
+      "last_success_at": "2027-01-01T01:02:57.529015+09:00"
     },
     "kma_daily": {
       "job_name": "kma_daily",
       "last_rows": 1,
-      "last_success_at": "2026-12-31T20:18:07.786544+09:00"
+      "last_success_at": "2027-01-01T00:22:53.288228+09:00"
     },
     "kma_hourly": {
       "job_name": "kma_hourly",
       "last_rows": 1,
-      "last_success_at": "2027-01-01T00:16:13.731728+09:00"
+      "last_success_at": "2027-01-01T01:13:20.066210+09:00"
     },
     "monthly": {
       "job_name": "monthly",
@@ -82,7 +82,6 @@
     }
   },
   "recent_failures": {
-    "kma_daily": 1,
-    "kma_hourly": 2
+    "kma_hourly": 1
   }
 }
