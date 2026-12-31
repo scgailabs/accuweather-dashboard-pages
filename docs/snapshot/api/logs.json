@@ -1,5 +1,25 @@
 [
   {
+    "created_at": "2027-01-01T05:03:08.325131+09:00",
+    "ended_at": "2027-01-01T05:03:07.750456+09:00",
+    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
+    "id": 11979,
+    "job_name": "kma_hourly",
+    "rows_inserted": 1,
+    "started_at": "2027-01-01T05:03:05.375308+09:00",
+    "status": "SUCCESS"
+  },
+  {
+    "created_at": "2027-01-01T05:03:05.246917+09:00",
+    "ended_at": "2027-01-01T05:03:04.850542+09:00",
+    "error_message": "hourly crawl completed. 90 records saved. attempt=1",
+    "id": 11978,
+    "job_name": "hourly",
+    "rows_inserted": 90,
+    "started_at": "2027-01-01T05:02:14.901723+09:00",
+    "status": "SUCCESS"
+  },
+  {
     "created_at": "2027-01-01T04:18:20.061018+09:00",
     "ended_at": "2027-01-01T04:18:19.522969+09:00",
     "error_message": "kma_daily crawl completed. 1 records saved. attempt=2",
@@ -477,26 +497,6 @@
     "job_name": "daily",
     "rows_inserted": 15,
     "started_at": "2026-12-31T16:14:46.011922+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-31T16:07:14.844073+09:00",
-    "ended_at": "2026-12-31T16:07:14.513850+09:00",
-    "error_message": "kma_hourly crawl completed. 1 records saved. attempt=1",
-    "id": 11929,
-    "job_name": "kma_hourly",
-    "rows_inserted": 1,
-    "started_at": "2026-12-31T16:07:14.252650+09:00",
-    "status": "SUCCESS"
-  },
-  {
-    "created_at": "2026-12-31T16:07:14.115910+09:00",
-    "ended_at": "2026-12-31T16:07:13.755075+09:00",
-    "error_message": "hourly crawl completed. 79 records saved. attempt=1",
-    "id": 11928,
-    "job_name": "hourly",
-    "rows_inserted": 79,
-    "started_at": "2026-12-31T16:06:23.240879+09:00",
     "status": "SUCCESS"
   }
 ]
