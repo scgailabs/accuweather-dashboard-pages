@@ -1,46 +1,6 @@
 [
   {
     "cnt": 1,
-    "job_name": "daily",
-    "last_error": null,
-    "last_event_at": "2026-12-25T16:14:45.464146+09:00",
-    "status": "SUCCESS",
-    "target_range_sample": null,
-    "time_slot": "2026-12-25T16:00:00+09:00",
-    "total_rows": 15
-  },
-  {
-    "cnt": 1,
-    "job_name": "hourly",
-    "last_error": null,
-    "last_event_at": "2026-12-25T16:04:27.950040+09:00",
-    "status": "SUCCESS",
-    "target_range_sample": null,
-    "time_slot": "2026-12-25T16:00:00+09:00",
-    "total_rows": 79
-  },
-  {
-    "cnt": 1,
-    "job_name": "kma_daily",
-    "last_error": null,
-    "last_event_at": "2026-12-25T16:14:46.609363+09:00",
-    "status": "SUCCESS",
-    "target_range_sample": null,
-    "time_slot": "2026-12-25T16:00:00+09:00",
-    "total_rows": 1
-  },
-  {
-    "cnt": 2,
-    "job_name": "kma_hourly",
-    "last_error": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
-    "last_event_at": "2026-12-25T16:09:49.688749+09:00",
-    "status": "SUCCESS",
-    "target_range_sample": null,
-    "time_slot": "2026-12-25T16:00:00+09:00",
-    "total_rows": 1
-  },
-  {
-    "cnt": 1,
     "job_name": "hourly",
     "last_error": null,
     "last_event_at": "2026-12-25T17:06:50.307800+09:00",
@@ -4267,6 +4227,46 @@
     "status": "SUCCESS",
     "target_range_sample": null,
     "time_slot": "2027-01-01T15:00:00+09:00",
+    "total_rows": 1
+  },
+  {
+    "cnt": 1,
+    "job_name": "daily",
+    "last_error": null,
+    "last_event_at": "2027-01-01T16:12:41.243231+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2027-01-01T16:00:00+09:00",
+    "total_rows": 15
+  },
+  {
+    "cnt": 1,
+    "job_name": "hourly",
+    "last_error": null,
+    "last_event_at": "2027-01-01T16:07:01.525352+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2027-01-01T16:00:00+09:00",
+    "total_rows": 79
+  },
+  {
+    "cnt": 2,
+    "job_name": "kma_daily",
+    "last_error": "HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=20) attempt=1",
+    "last_event_at": "2027-01-01T16:18:02.806239+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2027-01-01T16:00:00+09:00",
+    "total_rows": 1
+  },
+  {
+    "cnt": 1,
+    "job_name": "kma_hourly",
+    "last_error": null,
+    "last_event_at": "2027-01-01T16:07:02.296337+09:00",
+    "status": "SUCCESS",
+    "target_range_sample": null,
+    "time_slot": "2027-01-01T16:00:00+09:00",
     "total_rows": 1
   }
 ]
