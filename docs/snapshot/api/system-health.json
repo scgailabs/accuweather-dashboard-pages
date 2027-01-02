@@ -4,28 +4,28 @@
     {
       "detail": "",
       "job_name": "daily",
-      "last_seen_at": "2027-01-02T16:13:13.585690+09:00",
+      "last_seen_at": "2027-01-02T20:14:20.668971+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
     {
       "detail": "",
       "job_name": "hourly",
-      "last_seen_at": "2027-01-02T19:05:38.632364+09:00",
+      "last_seen_at": "2027-01-02T20:06:07.250805+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
     {
       "detail": "",
       "job_name": "kma_daily",
-      "last_seen_at": "2027-01-02T16:13:14.342843+09:00",
+      "last_seen_at": "2027-01-02T20:19:41.930154+09:00",
       "service_name": "accuweather-crawler",
-      "status": "IDLE"
+      "status": "RUNNING"
     },
     {
       "detail": "",
       "job_name": "kma_hourly",
-      "last_seen_at": "2027-01-02T19:05:39.531464+09:00",
+      "last_seen_at": "2027-01-02T20:06:08.004584+09:00",
       "service_name": "accuweather-crawler",
       "status": "IDLE"
     },
@@ -39,16 +39,16 @@
   ],
   "last_collection": {
     "daily": {
-      "last": "2027-01-02T16:13:12.689593+09:00"
+      "last": "2027-01-02T20:14:19.963966+09:00"
     },
     "hourly": {
-      "last": "2027-01-02T19:05:32.113852+09:00"
+      "last": "2027-01-02T20:06:02.308850+09:00"
     },
     "kma_daily": {
       "last": "2027-01-02T16:13:13.925391+09:00"
     },
     "kma_hourly": {
-      "last": "2027-01-02T19:05:39.043576+09:00"
+      "last": "2027-01-02T20:06:07.597063+09:00"
     },
     "monthly": {
       "last": "2027-01-01T23:30:00.436418+09:00"
@@ -58,12 +58,12 @@
     "daily": {
       "job_name": "daily",
       "last_rows": 15,
-      "last_success_at": "2027-01-02T16:13:13.575721+09:00"
+      "last_success_at": "2027-01-02T20:14:20.658180+09:00"
     },
     "hourly": {
       "job_name": "hourly",
       "last_rows": 96,
-      "last_success_at": "2027-01-02T19:05:38.623755+09:00"
+      "last_success_at": "2027-01-02T20:06:07.241236+09:00"
     },
     "kma_daily": {
       "job_name": "kma_daily",
@@ -73,7 +73,7 @@
     "kma_hourly": {
       "job_name": "kma_hourly",
       "last_rows": 1,
-      "last_success_at": "2027-01-02T19:05:39.523739+09:00"
+      "last_success_at": "2027-01-02T20:06:07.996532+09:00"
     },
     "monthly": {
       "job_name": "monthly",
@@ -81,5 +81,7 @@
       "last_success_at": "2027-01-01T23:30:47.076797+09:00"
     }
   },
-  "recent_failures": {}
+  "recent_failures": {
+    "kma_daily": 1
+  }
 }
